@@ -99,7 +99,7 @@ Pulmonitor-AI/
 **Samartha**  
 Data Engineer @ Infosys
 🎓  SQL | AI/ML | Python | PySpark | ETL/ELT | Apache Kafka | Data Pipelines | GCP | Banking Data
-🔗 [LinkedIn](https://www.linkedin.com/in/samartha-b0154a293) | [GitHub]https://github.com/Samartha003
+🔗 [LinkedIn](https://www.linkedin.com/in/samartha-b0154a293) | [GitHub](https://github.com/Samartha003)
 
 **Aadhith Sridharan**  
 Software Engineer Intern @ Center of Ophthalmology Data Analysis, Aravind Eye Hospital |
