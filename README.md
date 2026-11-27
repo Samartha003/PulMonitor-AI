@@ -91,7 +91,8 @@ Pulmonitor-AI/
 
 ##  Steramlit UI landing page
 
-![alt text](static/Streamlit_UI.png)
+<img width="777" height="365" alt="image" src="https://github.com/user-attachments/assets/c41bd141-2aee-4a7f-8136-df8645078395" />
+
 
 ## 🙌 Authors
 
